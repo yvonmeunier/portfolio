@@ -21,13 +21,27 @@
 <body>
     <a class="visually-hidden-focusable skip-link" href="#main-content">Skip to main content</a>
 
+    <nav class="terminal-bar" aria-label="Breadcrumb">
+        <div class="container-xxl">
+            <div class="content-shell mx-auto">
+                <ol class="terminal-breadcrumb">
+                    <li>
+                        <span class="terminal-prompt" aria-hidden="true">&gt;</span>
+                        <a class="terminal-link" href="../">Home</a>
+                    </li>
+                    <li>
+                        <span class="terminal-sep" aria-hidden="true">&gt;</span>
+                        <span class="terminal-current" aria-current="page">Projects</span>
+                        <span class="terminal-cursor" aria-hidden="true"></span>
+                    </li>
+                </ol>
+            </div>
+        </div>
+    </nav>
+
     <header id="banner">
         <div class="container-xxl">
-            <div class="content-shell mx-auto pt-3 pb-4 text-center">
-                <nav class="banner-nav d-flex justify-content-center gap-2 mb-3" aria-label="Primary">
-                    <a class="banner-nav-link" href="../">Home</a>
-                    <a class="banner-nav-link" href="../aboutme/">About Me</a>
-                </nav>
+            <div class="content-shell mx-auto py-4 text-center">
                 <h1 class="display-5 fw-bold mb-2">Projects</h1>
                 <p class="banner-subtitle mx-auto mb-0">
                     Real-time WebGL &amp; GLSL graphics demos and open-source software builds.
@@ -36,7 +50,7 @@
         </div>
     </header>
 
-    <main id="main-content" class="container-xxl py-4 pb-5">
+    <main id="main-content" class="container-xxl py-4 pb-5" tabindex="-1">
         <div class="content-shell mx-auto">
             <div class="filter-bar d-flex flex-wrap justify-content-center gap-2 mb-4" role="group"
                 aria-label="Filter projects by category">
