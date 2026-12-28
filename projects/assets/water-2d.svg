@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180">
+    <defs>
+        <linearGradient id="w2-sky" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#071320" />
+            <stop offset="100%" stop-color="#0f2b3f" />
+        </linearGradient>
+        <linearGradient id="w2-water" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#1992C2" stop-opacity="0.85" />
+            <stop offset="100%" stop-color="#071c2c" stop-opacity="0.95" />
+        </linearGradient>
+    </defs>
+    <rect width="400" height="180" fill="url(#w2-sky)" />
+    <path d="M0 94 C55 70 105 112 165 86 C225 60 275 110 335 84 C365 72 385 80 400 88 L400 180 L0 180 Z" fill="url(#w2-water)" />
+    <path d="M0 94 C55 70 105 112 165 86 C225 60 275 110 335 84 C365 72 385 80 400 88" fill="none" stroke="#FBEE98" stroke-width="2.6" />
+    <path d="M0 116 C65 98 125 130 190 112 C255 94 320 128 400 110" fill="none" stroke="#98FB98" stroke-width="1.6" opacity="0.65" />
+    <path d="M0 142 C75 128 150 152 230 138 C300 126 355 148 400 138" fill="none" stroke="#98FB98" stroke-width="1.2" opacity="0.35" />
+    <circle cx="90" cy="44" r="2.5" fill="#98FB98" opacity="0.45" />
+    <circle cx="235" cy="36" r="2" fill="#FBEE98" opacity="0.55" />
+    <circle cx="322" cy="48" r="2.5" fill="#1992C2" opacity="0.6" />
+</svg>

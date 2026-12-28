@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180">
+    <defs>
+        <linearGradient id="cw-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#071320" />
+            <stop offset="55%" stop-color="#0c263b" />
+            <stop offset="100%" stop-color="#11384d" />
+        </linearGradient>
+        <linearGradient id="cw-wave" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#1992C2" />
+            <stop offset="55%" stop-color="#98FB98" />
+            <stop offset="100%" stop-color="#FBEE98" />
+        </linearGradient>
+        <radialGradient id="cw-sun" cx="72%" cy="28%" r="36%">
+            <stop offset="0%" stop-color="#FBEE98" stop-opacity="0.9" />
+            <stop offset="45%" stop-color="#98FB98" stop-opacity="0.3" />
+            <stop offset="100%" stop-color="#1992C2" stop-opacity="0" />
+        </radialGradient>
+    </defs>
+    <rect width="400" height="180" fill="url(#cw-bg)" />
+    <circle cx="288" cy="50" r="64" fill="url(#cw-sun)" />
+    <circle cx="288" cy="50" r="14" fill="#FBEE98" opacity="0.9" />
+    <path d="M0 98 Q65 82 130 96 T260 92 T400 96 L400 180 L0 180 Z" fill="#0b2436" opacity="0.85" />
+    <path d="M0 106 Q70 86 140 104 T280 98 T400 104" fill="none" stroke="url(#cw-wave)" stroke-width="2.5" opacity="0.95" />
+    <path d="M0 124 Q80 108 160 124 T320 118 T400 124" fill="none" stroke="#98FB98" stroke-width="1.8" opacity="0.7" />
+    <path d="M0 144 Q90 130 180 144 T350 138 T400 144" fill="none" stroke="#1992C2" stroke-width="1.5" opacity="0.65" />
+    <path d="M0 164 Q100 154 200 164 T400 160" fill="none" stroke="#FBEE98" stroke-width="1.2" opacity="0.45" />
+    <path d="M60 180 L130 98 M140 180 L190 96 M220 180 L250 96 M305 180 L315 98" stroke="#98FB98" stroke-width="0.9" opacity="0.22" />
+</svg>
