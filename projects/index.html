@@ -4,30 +4,462 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Yvon's Portfolio</title>
+    <title>Projects | Yvon's Portfolio</title>
+    <meta name="description" content="Real-time WebGL and GLSL graphics demos alongside open-source software projects by Yvon Meunier.">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
+    <noscript>
+        <style>
+            .filter-bar {
+                display: none !important;
+            }
+        </style>
+    </noscript>
 </head>
 
 <body>
-    <h2>This is a Work in Progress (WIP) page containing links to various projects, some being on this very website and others are just repositories.</h2>
-    <a class="card text-bg-light mb-3" href="/portfolio/graphics/SpinTriangle">
-        <div class="card-body">
-            <h2 class="card-title">Spinning Triangle</h2>
-            <p class="card-text">
-                A page showcasing a spinning triangle made with WebGL and GLSL.
-            </p>
+    <a class="visually-hidden-focusable skip-link" href="#main-content">Skip to main content</a>
+
+    <header id="banner">
+        <div class="container-xxl">
+            <div class="content-shell mx-auto pt-3 pb-4 text-center">
+                <nav class="banner-nav d-flex justify-content-center gap-2 mb-3" aria-label="Primary">
+                    <a class="banner-nav-link" href="../">Home</a>
+                    <a class="banner-nav-link" href="../aboutme/">About Me</a>
+                </nav>
+                <h1 class="display-5 fw-bold mb-2">Projects</h1>
+                <p class="banner-subtitle mx-auto mb-0">
+                    Real-time WebGL &amp; GLSL graphics demos and open-source software builds.
+                </p>
+            </div>
         </div>
-    </a>
-    <a class="card text-bg-light mb-3" href="/portfolio/graphics/water/">
-        <div class="card-body">
-            <h2 class="card-title">Water simulation</h2>
-            <p class="card-text">
-                A page showcasing a 2D water simulation shader.
-            </p>
+    </header>
+
+    <main id="main-content" class="container-xxl py-4 pb-5">
+        <div class="content-shell mx-auto">
+            <div class="filter-bar d-flex flex-wrap justify-content-center gap-2 mb-4" role="group"
+                aria-label="Filter projects by category">
+                <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">
+                    All <span class="filter-count">(6)</span>
+                </button>
+                <button type="button" class="filter-pill" data-filter="graphics" aria-pressed="false">
+                    Graphics <span class="filter-count">(4)</span>
+                </button>
+                <button type="button" class="filter-pill" data-filter="software" aria-pressed="false">
+                    Software <span class="filter-count">(2)</span>
+                </button>
+            </div>
+            <p id="filter-status" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></p>
+
+            <section class="project-section" data-category="graphics" aria-labelledby="heading-graphics">
+                <div class="section-heading d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-3">
+                    <h2 id="heading-graphics" class="h3 mb-0">Interactive Graphics Demos</h2>
+                    <span class="section-meta">4 demos</span>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 g-4">
+                    <div class="col project-item" data-category="graphics">
+                        <article class="card text-bg-light project-card h-100" data-bs-theme="light">
+                            <div class="project-visual">
+                                <svg viewBox="0 0 400 180" aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="cw-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#071320" />
+                                            <stop offset="55%" stop-color="#0c263b" />
+                                            <stop offset="100%" stop-color="#11384d" />
+                                        </linearGradient>
+                                        <linearGradient id="cw-wave" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#1992C2" />
+                                            <stop offset="55%" stop-color="#98FB98" />
+                                            <stop offset="100%" stop-color="#FBEE98" />
+                                        </linearGradient>
+                                        <radialGradient id="cw-sun" cx="72%" cy="28%" r="36%">
+                                            <stop offset="0%" stop-color="#FBEE98" stop-opacity="0.9" />
+                                            <stop offset="45%" stop-color="#98FB98" stop-opacity="0.3" />
+                                            <stop offset="100%" stop-color="#1992C2" stop-opacity="0" />
+                                        </radialGradient>
+                                    </defs>
+                                    <rect width="400" height="180" fill="url(#cw-bg)" />
+                                    <circle cx="288" cy="50" r="64" fill="url(#cw-sun)" />
+                                    <circle cx="288" cy="50" r="14" fill="#FBEE98" opacity="0.9" />
+                                    <path d="M0 98 Q65 82 130 96 T260 92 T400 96 L400 180 L0 180 Z"
+                                        fill="#0b2436" opacity="0.85" />
+                                    <path d="M0 106 Q70 86 140 104 T280 98 T400 104" fill="none"
+                                        stroke="url(#cw-wave)" stroke-width="2.5" opacity="0.95" />
+                                    <path d="M0 124 Q80 108 160 124 T320 118 T400 124" fill="none"
+                                        stroke="#98FB98" stroke-width="1.8" opacity="0.7" />
+                                    <path d="M0 144 Q90 130 180 144 T350 138 T400 144" fill="none"
+                                        stroke="#1992C2" stroke-width="1.5" opacity="0.65" />
+                                    <path d="M0 164 Q100 154 200 164 T400 160" fill="none" stroke="#FBEE98"
+                                        stroke-width="1.2" opacity="0.45" />
+                                    <path d="M60 180 L130 98 M140 180 L190 96 M220 180 L250 96 M305 180 L315 98"
+                                        stroke="#98FB98" stroke-width="0.9" opacity="0.22" />
+                                </svg>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex align-items-start justify-content-between gap-2 mb-2">
+                                    <h3 class="card-title mb-0">Cooler Water</h3>
+                                    <span class="badge badge-featured">Featured</span>
+                                </div>
+                                <p class="card-text">
+                                    3D Fresnel water shader built with Three.js, custom GLSL vertex/fragment shaders,
+                                    and interactive OrbitControls.
+                                </p>
+                                <div class="tech-list d-flex flex-wrap gap-2 mt-auto mb-3">
+                                    <span class="badge tech-badge">Three.js</span>
+                                    <span class="badge tech-badge">GLSL</span>
+                                    <span class="badge tech-badge">WebGL</span>
+                                </div>
+                                <div class="card-actions d-flex flex-wrap gap-2 pt-2 border-top">
+                                    <a class="btn btn-primary-action btn-sm d-inline-flex align-items-center gap-1 stretched-link"
+                                        href="../graphics/water-but-cooler/" aria-label="Live Demo: Cooler Water">
+                                        <svg class="action-icon" viewBox="0 0 16 16" width="14" height="14"
+                                            fill="currentColor" aria-hidden="true">
+                                            <path d="M4.5 3.2v9.6L12.5 8 4.5 3.2z" />
+                                        </svg>
+                                        <span>Live Demo</span>
+                                    </a>
+                                    <a class="btn btn-outline-dark btn-sm d-inline-flex align-items-center gap-1 position-relative z-2"
+                                        href="https://github.com/yvonmeunier/portfolio/tree/main/graphics/water-but-cooler"
+                                        target="_blank" rel="noopener noreferrer"
+                                        aria-label="Source: Cooler Water (opens in a new tab)">
+                                        <svg class="action-icon" viewBox="0 0 16 16" width="14" height="14"
+                                            fill="none" stroke="currentColor" stroke-width="1.6"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5.5 4.5 2 8l3.5 3.5M10.5 4.5 14 8l-3.5 3.5M9 3 7 13" />
+                                        </svg>
+                                        <span>Source</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col project-item" data-category="graphics">
+                        <article class="card text-bg-light project-card h-100" data-bs-theme="light">
+                            <div class="project-visual">
+                                <svg viewBox="0 0 400 180" aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="w2-sky" x1="0%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" stop-color="#071320" />
+                                            <stop offset="100%" stop-color="#0f2b3f" />
+                                        </linearGradient>
+                                        <linearGradient id="w2-water" x1="0%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" stop-color="#1992C2" stop-opacity="0.85" />
+                                            <stop offset="100%" stop-color="#071c2c" stop-opacity="0.95" />
+                                        </linearGradient>
+                                    </defs>
+                                    <rect width="400" height="180" fill="url(#w2-sky)" />
+                                    <path d="M0 94 C55 70 105 112 165 86 C225 60 275 110 335 84 C365 72 385 80 400 88 L400 180 L0 180 Z"
+                                        fill="url(#w2-water)" />
+                                    <path d="M0 94 C55 70 105 112 165 86 C225 60 275 110 335 84 C365 72 385 80 400 88"
+                                        fill="none" stroke="#FBEE98" stroke-width="2.6" />
+                                    <path d="M0 116 C65 98 125 130 190 112 C255 94 320 128 400 110" fill="none"
+                                        stroke="#98FB98" stroke-width="1.6" opacity="0.65" />
+                                    <path d="M0 142 C75 128 150 152 230 138 C300 126 355 148 400 138" fill="none"
+                                        stroke="#98FB98" stroke-width="1.2" opacity="0.35" />
+                                    <circle cx="90" cy="44" r="2.5" fill="#98FB98" opacity="0.45" />
+                                    <circle cx="235" cy="36" r="2" fill="#FBEE98" opacity="0.55" />
+                                    <circle cx="322" cy="48" r="2.5" fill="#1992C2" opacity="0.6" />
+                                </svg>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title mb-2">2D Water Simulation</h3>
+                                <p class="card-text">
+                                    Animated 2D water wave fragment shader powered by Perlin noise, GLSL, and
+                                    GlslCanvas.
+                                </p>
+                                <div class="tech-list d-flex flex-wrap gap-2 mt-auto mb-3">
+                                    <span class="badge tech-badge">GLSL</span>
+                                    <span class="badge tech-badge">Fragment Shader</span>
+                                    <span class="badge tech-badge">GlslCanvas</span>
+                                </div>
+                                <div class="card-actions d-flex flex-wrap gap-2 pt-2 border-top">
+                                    <a class="btn btn-primary-action btn-sm d-inline-flex align-items-center gap-1 stretched-link"
+                                        href="../graphics/water/" aria-label="Live Demo: 2D Water Simulation">
+                                        <svg class="action-icon" viewBox="0 0 16 16" width="14" height="14"
+                                            fill="currentColor" aria-hidden="true">
+                                            <path d="M4.5 3.2v9.6L12.5 8 4.5 3.2z" />
+                                        </svg>
+                                        <span>Live Demo</span>
+                                    </a>
+                                    <a class="btn btn-outline-dark btn-sm d-inline-flex align-items-center gap-1 position-relative z-2"
+                                        href="https://github.com/yvonmeunier/portfolio/tree/main/graphics/water"
+                                        target="_blank" rel="noopener noreferrer"
+                                        aria-label="Source: 2D Water Simulation (opens in a new tab)">
+                                        <svg class="action-icon" viewBox="0 0 16 16" width="14" height="14"
+                                            fill="none" stroke="currentColor" stroke-width="1.6"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5.5 4.5 2 8l3.5 3.5M10.5 4.5 14 8l-3.5 3.5M9 3 7 13" />
+                                        </svg>
+                                        <span>Source</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col project-item" data-category="graphics">
+                        <article class="card text-bg-light project-card h-100" data-bs-theme="light">
+                            <div class="project-visual">
+                                <svg viewBox="0 0 400 180" aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="st-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#0b1220" />
+                                            <stop offset="100%" stop-color="#142334" />
+                                        </linearGradient>
+                                        <linearGradient id="st-tri" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#1992C2" />
+                                            <stop offset="50%" stop-color="#98FB98" />
+                                            <stop offset="100%" stop-color="#FBEE98" />
+                                        </linearGradient>
+                                    </defs>
+                                    <rect width="400" height="180" fill="url(#st-bg)" />
+                                    <circle cx="200" cy="92" r="64" fill="none" stroke="#1992C2" stroke-width="1.2"
+                                        stroke-dasharray="5 6" opacity="0.45" />
+                                    <path d="M150 48 A64 64 0 0 1 258 64" fill="none" stroke="#FBEE98"
+                                        stroke-width="1.8" stroke-linecap="round" opacity="0.7" />
+                                    <polygon points="200,32 252,126 148,126" fill="none" stroke="#1992C2"
+                                        stroke-width="1.5" opacity="0.35" transform="rotate(-24 200 92)" />
+                                    <polygon points="200,32 252,126 148,126" fill="none" stroke="#98FB98"
+                                        stroke-width="1.5" opacity="0.5" transform="rotate(-12 200 92)" />
+                                    <polygon points="200,32 252,126 148,126" fill="url(#st-tri)" opacity="0.92"
+                                        transform="rotate(8 200 92)" />
+                                    <circle cx="200" cy="92" r="3" fill="#0b1220" />
+                                </svg>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title mb-2">Spinning Triangle</h3>
+                                <p class="card-text">
+                                    Rotating triangle rendered on the GPU with WebGL2 and custom GLSL shaders.
+                                </p>
+                                <div class="tech-list d-flex flex-wrap gap-2 mt-auto mb-3">
+                                    <span class="badge tech-badge">WebGL2</span>
+                                    <span class="badge tech-badge">GLSL</span>
+                                    <span class="badge tech-badge">JavaScript</span>
+                                </div>
+                                <div class="card-actions d-flex flex-wrap gap-2 pt-2 border-top">
+                                    <a class="btn btn-primary-action btn-sm d-inline-flex align-items-center gap-1 stretched-link"
+                                        href="../graphics/SpinTriangle/" aria-label="Live Demo: Spinning Triangle">
+                                        <svg class="action-icon" viewBox="0 0 16 16" width="14" height="14"
+                                            fill="currentColor" aria-hidden="true">
+                                            <path d="M4.5 3.2v9.6L12.5 8 4.5 3.2z" />
+                                        </svg>
+                                        <span>Live Demo</span>
+                                    </a>
+                                    <a class="btn btn-outline-dark btn-sm d-inline-flex align-items-center gap-1 position-relative z-2"
+                                        href="https://github.com/yvonmeunier/portfolio/tree/main/graphics/SpinTriangle"
+                                        target="_blank" rel="noopener noreferrer"
+                                        aria-label="Source: Spinning Triangle (opens in a new tab)">
+                                        <svg class="action-icon" viewBox="0 0 16 16" width="14" height="14"
+                                            fill="none" stroke="currentColor" stroke-width="1.6"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5.5 4.5 2 8l3.5 3.5M10.5 4.5 14 8l-3.5 3.5M9 3 7 13" />
+                                        </svg>
+                                        <span>Source</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col project-item" data-category="graphics">
+                        <article class="card text-bg-light project-card h-100" data-bs-theme="light">
+                            <div class="project-visual">
+                                <svg viewBox="0 0 400 180" aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="ht-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#0b1320" />
+                                            <stop offset="100%" stop-color="#122130" />
+                                        </linearGradient>
+                                        <linearGradient id="ht-tri" x1="50%" y1="0%" x2="50%" y2="100%">
+                                            <stop offset="0%" stop-color="#FBEE98" />
+                                            <stop offset="52%" stop-color="#98FB98" />
+                                            <stop offset="100%" stop-color="#1992C2" />
+                                        </linearGradient>
+                                    </defs>
+                                    <rect width="400" height="180" fill="url(#ht-bg)" />
+                                    <line x1="200" y1="16" x2="200" y2="164" stroke="#1992C2" stroke-width="1"
+                                        opacity="0.35" />
+                                    <line x1="48" y1="90" x2="352" y2="90" stroke="#1992C2" stroke-width="1"
+                                        opacity="0.35" />
+                                    <rect x="96" y="24" width="208" height="132" fill="none" stroke="#1992C2"
+                                        stroke-width="1" stroke-dasharray="4 4" opacity="0.3" />
+                                    <polygon points="200,34 268,140 132,140" fill="url(#ht-tri)" opacity="0.9" />
+                                    <circle cx="200" cy="34" r="4.5" fill="#FBEE98" />
+                                    <circle cx="268" cy="140" r="4.5" fill="#98FB98" />
+                                    <circle cx="132" cy="140" r="4.5" fill="#1992C2" />
+                                </svg>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title mb-2">Hello Triangle</h3>
+                                <p class="card-text">
+                                    Foundational WebGL2 pipeline experiment covering clip space, vertex shaders, and
+                                    fragment rasterization.
+                                </p>
+                                <div class="tech-list d-flex flex-wrap gap-2 mt-auto mb-3">
+                                    <span class="badge tech-badge">WebGL2</span>
+                                    <span class="badge tech-badge">GLSL</span>
+                                    <span class="badge tech-badge">Shaders</span>
+                                </div>
+                                <div class="card-actions d-flex flex-wrap gap-2 pt-2 border-top">
+                                    <a class="btn btn-primary-action btn-sm d-inline-flex align-items-center gap-1 stretched-link"
+                                        href="../graphics/HelloTriangle/" aria-label="Live Demo: Hello Triangle">
+                                        <svg class="action-icon" viewBox="0 0 16 16" width="14" height="14"
+                                            fill="currentColor" aria-hidden="true">
+                                            <path d="M4.5 3.2v9.6L12.5 8 4.5 3.2z" />
+                                        </svg>
+                                        <span>Live Demo</span>
+                                    </a>
+                                    <a class="btn btn-outline-dark btn-sm d-inline-flex align-items-center gap-1 position-relative z-2"
+                                        href="https://github.com/yvonmeunier/portfolio/tree/main/graphics/HelloTriangle"
+                                        target="_blank" rel="noopener noreferrer"
+                                        aria-label="Source: Hello Triangle (opens in a new tab)">
+                                        <svg class="action-icon" viewBox="0 0 16 16" width="14" height="14"
+                                            fill="none" stroke="currentColor" stroke-width="1.6"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M5.5 4.5 2 8l3.5 3.5M10.5 4.5 14 8l-3.5 3.5M9 3 7 13" />
+                                        </svg>
+                                        <span>Source</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="project-section" data-category="software" aria-labelledby="heading-software">
+                <div class="section-heading d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-3">
+                    <h2 id="heading-software" class="h3 mb-0">Software &amp; Repositories</h2>
+                    <span class="section-meta">2 repositories</span>
+                </div>
+
+                <div class="row row-cols-1 row-cols-md-2 g-4">
+                    <div class="col project-item" data-category="software">
+                        <article class="card text-bg-light project-card h-100" data-bs-theme="light">
+                            <div class="project-visual">
+                                <svg viewBox="0 0 400 180" aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="b256-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#09131f" />
+                                            <stop offset="100%" stop-color="#122738" />
+                                        </linearGradient>
+                                    </defs>
+                                    <rect width="400" height="180" fill="url(#b256-bg)" />
+                                    <g stroke="#1992C2" stroke-width="1.8" opacity="0.65">
+                                        <line x1="108" y1="90" x2="170" y2="90" />
+                                        <line x1="230" y1="90" x2="292" y2="90" />
+                                        <line x1="200" y1="60" x2="200" y2="34" />
+                                        <line x1="200" y1="120" x2="200" y2="146" />
+                                    </g>
+                                    <rect x="64" y="64" width="46" height="52" rx="8" fill="#0d2233" stroke="#1992C2"
+                                        stroke-width="2" />
+                                    <rect x="170" y="56" width="60" height="68" rx="10" fill="#102b3d" stroke="#98FB98"
+                                        stroke-width="2.2" />
+                                    <rect x="290" y="64" width="46" height="52" rx="8" fill="#0d2233" stroke="#FBEE98"
+                                        stroke-width="2" />
+                                    <polygon points="200,72 214,90 200,108 186,90" fill="none" stroke="#98FB98"
+                                        stroke-width="2" />
+                                    <line x1="78" y1="84" x2="96" y2="84" stroke="#1992C2" stroke-width="2" />
+                                    <line x1="78" y1="96" x2="92" y2="96" stroke="#98FB98" stroke-width="2" />
+                                    <line x1="304" y1="84" x2="322" y2="84" stroke="#FBEE98" stroke-width="2" />
+                                    <line x1="304" y1="96" x2="318" y2="96" stroke="#1992C2" stroke-width="2" />
+                                    <circle cx="200" cy="30" r="4" fill="#98FB98" />
+                                    <circle cx="200" cy="150" r="4" fill="#FBEE98" />
+                                </svg>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title mb-2">256Bit</h3>
+                                <p class="card-text">
+                                    Node.js and TypeScript web app interacting with Ethereum and Bitcoin testnets,
+                                    backed by MongoDB and Docker.
+                                </p>
+                                <div class="tech-list d-flex flex-wrap gap-2 mt-auto mb-3">
+                                    <span class="badge tech-badge">TypeScript</span>
+                                    <span class="badge tech-badge">Node.js</span>
+                                    <span class="badge tech-badge">MongoDB</span>
+                                    <span class="badge tech-badge">Docker</span>
+                                </div>
+                                <div class="card-actions d-flex flex-wrap gap-2 pt-2 border-top">
+                                    <a class="btn btn-primary-action btn-sm d-inline-flex align-items-center gap-1 stretched-link"
+                                        href="https://github.com/yvonmeunier/256Bit" target="_blank"
+                                        rel="noopener noreferrer"
+                                        aria-label="View on GitHub: 256Bit (opens in a new tab)">
+                                        <svg class="action-icon" viewBox="0 0 16 16" width="14" height="14"
+                                            fill="none" stroke="currentColor" stroke-width="1.6"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M6 3.5H3.5v9h9V10M9 3.5h3.5V7M12.5 3.5 7 9" />
+                                        </svg>
+                                        <span>View on GitHub</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col project-item" data-category="software">
+                        <article class="card text-bg-light project-card h-100" data-bs-theme="light">
+                            <div class="project-visual">
+                                <svg viewBox="0 0 400 180" aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="jg-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#0b1320" />
+                                            <stop offset="100%" stop-color="#132636" />
+                                        </linearGradient>
+                                    </defs>
+                                    <rect width="400" height="180" fill="url(#jg-bg)" />
+                                    <g stroke="#1992C2" stroke-width="0.8" opacity="0.2">
+                                        <line x1="0" y1="45" x2="400" y2="45" />
+                                        <line x1="0" y1="90" x2="400" y2="90" />
+                                        <line x1="0" y1="135" x2="400" y2="135" />
+                                        <line x1="100" y1="0" x2="100" y2="180" />
+                                        <line x1="200" y1="0" x2="200" y2="180" />
+                                        <line x1="300" y1="0" x2="300" y2="180" />
+                                    </g>
+                                    <rect x="44" y="132" width="112" height="12" rx="3" fill="#1992C2" />
+                                    <rect x="176" y="102" width="84" height="12" rx="3" fill="#1992C2" />
+                                    <rect x="278" y="72" width="76" height="12" rx="3" fill="#98FB98" />
+                                    <rect x="92" y="104" width="22" height="26" rx="4" fill="#98FB98" />
+                                    <path d="M114 106 Q146 66 192 94" fill="none" stroke="#FBEE98" stroke-width="1.8"
+                                        stroke-dasharray="4 4" />
+                                    <polygon points="316,44 323,54 316,64 309,54" fill="#FBEE98" />
+                                </svg>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title mb-2">Java Game &amp; Custom Engine</h3>
+                                <p class="card-text">
+                                    Video game built from scratch in Java with a custom object-oriented game engine and
+                                    gameplay loop.
+                                </p>
+                                <div class="tech-list d-flex flex-wrap gap-2 mt-auto mb-3">
+                                    <span class="badge tech-badge">Java</span>
+                                    <span class="badge tech-badge">OOP</span>
+                                    <span class="badge tech-badge">Game Engine</span>
+                                </div>
+                                <div class="card-actions d-flex flex-wrap gap-2 pt-2 border-top">
+                                    <a class="btn btn-primary-action btn-sm d-inline-flex align-items-center gap-1 stretched-link"
+                                        href="https://github.com/yvonmeunier/Game" target="_blank"
+                                        rel="noopener noreferrer"
+                                        aria-label="View on GitHub: Java Game &amp; Custom Engine (opens in a new tab)">
+                                        <svg class="action-icon" viewBox="0 0 16 16" width="14" height="14"
+                                            fill="none" stroke="currentColor" stroke-width="1.6"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M6 3.5H3.5v9h9V10M9 3.5h3.5V7M12.5 3.5 7 9" />
+                                        </svg>
+                                        <span>View on GitHub</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
         </div>
-    </a>
+    </main>
+
+    <script src="main.js" defer></script>
 </body>
 
 </html>
