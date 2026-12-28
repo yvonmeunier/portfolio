@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180">
+    <defs>
+        <linearGradient id="ht-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0b1320" />
+            <stop offset="100%" stop-color="#122130" />
+        </linearGradient>
+        <linearGradient id="ht-tri" x1="50%" y1="0%" x2="50%" y2="100%">
+            <stop offset="0%" stop-color="#FBEE98" />
+            <stop offset="52%" stop-color="#98FB98" />
+            <stop offset="100%" stop-color="#1992C2" />
+        </linearGradient>
+    </defs>
+    <rect width="400" height="180" fill="url(#ht-bg)" />
+    <line x1="200" y1="16" x2="200" y2="164" stroke="#1992C2" stroke-width="1" opacity="0.35" />
+    <line x1="48" y1="90" x2="352" y2="90" stroke="#1992C2" stroke-width="1" opacity="0.35" />
+    <rect x="96" y="24" width="208" height="132" fill="none" stroke="#1992C2" stroke-width="1" stroke-dasharray="4 4" opacity="0.3" />
+    <polygon points="200,34 268,140 132,140" fill="url(#ht-tri)" opacity="0.9" />
+    <circle cx="200" cy="34" r="4.5" fill="#FBEE98" />
+    <circle cx="268" cy="140" r="4.5" fill="#98FB98" />
+    <circle cx="132" cy="140" r="4.5" fill="#1992C2" />
+</svg>
